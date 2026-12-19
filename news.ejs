@@ -1,0 +1,5 @@
+<ul class="news-list">
+<% for (const item of items) { %>
+<li class="news-item" <%= metadataAttrs(item) %>><div class="news-meta"><%= item.when %> · <%= item.kind %></div><% if (item.href) { %><a class="news-title" href="<%- item.href %>"><%= item.title %></a><% } else { %><span class="news-title"><%= item.title %></span><% } %><div class="news-desc"><%= item.description %></div></li>
+<% } %>
+</ul>

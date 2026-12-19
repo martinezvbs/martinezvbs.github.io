@@ -1,0 +1,71 @@
+# One source for the News page and the "Recent news" block on About.
+# `date` sorts the list; `when` is what visitors see (use the real precision you know).
+# `href` is optional.
+
+- title: "Mentor, Yale Healthcare Hackathon 2027"
+  description: "Mentoring teams at Yale's annual healthcare hackathon, From Insight to Impact (January 22–24, New Haven)."
+  when: "Jan 2027"
+  date: 2027-01-22
+  kind: Mentoring
+  href: https://medicine.yale.edu/news-article/2027-yale-healthcare-hackathon/
+
+- title: "AACR Conference: Redefining Lung Cancer"
+  description: "Presenting the GAINS resource of spontaneous lung tumors in aged, diverse mice (January 14–17, San Diego)."
+  when: "Jan 2027"
+  date: 2027-01-14
+  kind: Presenting
+  href: https://www.aacr.org/meeting/aacr-lung-cancer-conference/
+  # Once the format is known, add "poster" or "talk" to the description.
+
+- title: "Columbia HICCC Clinical Trials Training Program"
+  description: "Accepted into the Herbert Irving Comprehensive Cancer Center's program on research skills for patient-centered clinical trials."
+  when: "Dec 2026"
+  date: 2026-12-17
+  kind: Accepted
+  href: https://cancer.columbia.edu/programs/hiccc-clinical-trials-training-program
+
+- title: "AACR Data Science and Artificial Intelligence in Oncology Conference"
+  description: "Abstract submitted as presenting author (March 4–7, 2027): Toward a human-mouse map of spontaneous lung and liver cancer in aged, genetically diverse mice."
+  when: "Dec 2026"
+  date: 2026-12-08
+  kind: Submitted
+  # Once accepted: kind: Presenting, when: "Mar 2027", date: 2027-03-04, drop "Abstract submitted..."
+
+- title: "GAINS preprint on bioRxiv"
+  description: "A resource of spontaneous tumors in genetically diverse aged mice that display the spectrum of early human lung cancer."
+  when: "Dec 2026"
+  date: 2026-12-01
+  kind: Preprint
+  href: https://doi.org/10.64898/2026.12.01.770536
+
+- title: "34th Annual Short Course on Experimental Models of Human Cancer"
+  description: "Tracing the tumor-initiating cell landscape through integrated single-cell and spatial transcriptomic profiling of patient-derived xenograft models."
+  when: "2026"
+  date: 2026-01-01
+  kind: Presented
+
+- title: "Joined the Chuang Lab at The Jackson Laboratory"
+  description: "Started my PhD in Biomedical Sciences (University of Connecticut Health Center) at the JAX Cancer Center."
+  when: "Sep 2025"
+  date: 2025-09-01
+  kind: Milestone
+  href: https://chuanglab.org/
+
+- title: "Yale Pathology Retreat"
+  description: "CRISPR-PIPE: a toolkit for bulk, single-cell and spatial CRISPR screens."
+  when: "2025"
+  date: 2025-03-01
+  kind: Presented
+
+- title: "Peer-to-peer teaching, Yale Medical Library"
+  description: "Introduction to CRISPR screen analysis with the MAGeCK R package."
+  when: "Feb 2025"
+  date: 2025-02-20
+  kind: Taught
+  href: https://schedule.yale.edu/event/14097401
+
+- title: "Yale Postgraduate Association Research Symposium"
+  description: "Epigenetic and transcriptional profiling of PBAF-deficient small cell lung cancer."
+  when: "2024"
+  date: 2024-01-01
+  kind: Presented

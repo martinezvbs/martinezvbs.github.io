@@ -1,0 +1,16 @@
+---
+title: "News"
+subtitle: "Talks, teaching, papers and milestones."
+listing:
+  id: news-all
+  contents: news.yml
+  template: news.ejs
+  sort: "date desc"
+  sort-ui: false
+  filter-ui: false
+include-after-body:
+  text: '<script src="assets/header-cells.js" data-mode="segment" defer></script>'
+---
+
+::: {#news-all}
+:::

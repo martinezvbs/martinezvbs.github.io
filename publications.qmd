@@ -1,0 +1,64 @@
+---
+title: "Publications"
+include-after-body:
+  text: '<script src="assets/header-cells.js" data-mode="transcripts" defer></script>'
+---
+
+::: {.pub-list}
+
+## Preprints
+
+1. Thiesen, A., Noorbakhsh, J., Akkurt, S., Ferraj, A., Koegel, K., Warren, A.,
+   Reifsnyder, P., Sheehan, S., [Martínez-Villalobos, J.M.]{.me}, Wong, J.K.,
+   Sheridan, T., Jocoy, E.L., Wu, T.-C., Robson, P., West, A.P., Anczukow, O.,
+   Politi, K., Palucka, K., Chuang, J.H., & Korstanje, R. (2026).
+   GAINS: a resource of spontaneous tumors in genetically diverse aged mice that
+   display the spectrum of early human lung cancer. *bioRxiv*.
+   [doi:10.64898/2026.12.01.770536](https://doi.org/10.64898/2026.12.01.770536)
+
+## Journal articles and abstracts
+
+1. Aitymbayev, D., Hammes, E., Innes, L., Zaher, H.M.,
+   [Martínez-Villalobos, J.M.]{.me}, Augert, A., & Bakhoum, M. (2026).
+   BAP1 loss rewires chromatin and lineage identity in uveal melanoma.
+   *Cancer Research* (AACR Annual Meeting abstract).
+   [doi:10.1158/1538-7445.AM2026-3198](https://doi.org/10.1158/1538-7445.AM2026-3198)
+
+2. Lomelí-Ortega, C.O., Barajas-Sandoval, D., Ramírez-Sánchez, I.,
+   [Martínez-Villalobos, J.M.]{.me}, Leptihn, S., & Quiroz-Guzmán, E. (2025).
+   Complete genome sequence of *Vibrio diabolicus* bacteriophage vB_Vc_SrVc2 and
+   its efficacy as prophylactic phage therapy. *Virology* 602, 110322.
+   [doi:10.1016/j.virol.2024.110322](https://doi.org/10.1016/j.virol.2024.110322)
+
+3. Cortes-Ortega, E., Hansen, E.G., Iskender, I., Farmer, M.,
+   [Martínez-Villalobos, J.M.]{.me}, Vitt, J., & Bowden, S. (2024).
+   Isolation and characterization of *Salmonella enterica*- and
+   *Escherichia coli*-specific bacteriophages of the genus *Epseptimavirus* from
+   wastewater in Minnesota. *Archives of Virology*.
+   [doi:10.1007/s00705-024-06190-5](https://doi.org/10.1007/s00705-024-06190-5)
+
+4. Escudero-Agudelo, J., [Martínez-Villalobos, J.M.]{.me}, Arocha-Garza, H.,
+   Galán-Wong, L.J., Avilés-Arnaut, H., & De la Torre-Zavala, S. (2023).
+   Systematic bioprospection for cellulolytic actinomycetes in the Chihuahuan
+   Desert: isolation and enzymatic profiling. *PeerJ* 11:e16119.
+   [doi:10.7717/peerj.16119](https://doi.org/10.7717/peerj.16119)
+
+5. Lomelí-Ortega, C.O., Barajas-Sandoval, D.R., [Martínez-Villalobos, J.M.]{.me},
+   *et al.* (2022). A broad-host-range phage cocktail selectively and effectively
+   eliminates *Vibrio* species from shrimp aquaculture environment.
+   *Microbial Ecology* 86, 1443–1446.
+   [doi:10.1007/s00248-022-02118-1](https://doi.org/10.1007/s00248-022-02118-1)
+
+## Selected talks
+
+- **Short Course on Experimental Models of Human Cancer** (34th, 2026).
+  Tracing the tumor-initiating cell landscape through integrated single-cell and
+  spatial transcriptomic profiling of patient-derived xenograft models.
+- **Yale Pathology Retreat** (2025). CRISPR-PIPE: a toolkit for bulk, single-cell
+  and spatial CRISPR screens.
+- **Yale Medical Library, peer-to-peer teaching** (2025). CRISPR screen analysis
+  with MAGeCKFlute.
+- **Yale Postgraduate Association Research Symposium** (2024). Epigenetic and
+  transcriptional profiling of PBAF-deficient small cell lung cancer.
+
+:::

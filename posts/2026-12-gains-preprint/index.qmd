@@ -1,0 +1,16 @@
+---
+title: "GAINS: spontaneous tumors in aged, genetically diverse mice"
+description: "A new preprint describes a resource of spontaneous lung tumors that span the spectrum of early human lung cancer."
+date: 2026-12-18
+categories: [preprint, lung cancer, mouse models]
+draft: true   # remove this line to publish
+---
+
+Our preprint describing GAINS, a resource of spontaneous tumors in genetically
+diverse aged mice, is now on
+[bioRxiv](https://doi.org/10.64898/2026.12.01.770536). The tumors display the
+spectrum of early human lung cancer.
+
+<!-- Draft: write two or three plain sentences on why spontaneous tumors in aged,
+diverse mice matter and what part of the resource you work on. Only approved
+figures. -->

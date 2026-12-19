@@ -1,0 +1,76 @@
+---
+title: "Juan Martinez‑Villalobos"
+pagetitle: "Juan Martinez-Villalobos"
+subtitle: |
+  PhD student, Biomedical Sciences\
+  [Chuang Lab](https://chuanglab.org/), The Jackson Laboratory
+image: files/portrait.jpg
+image-alt: "Portrait of Juan Martinez-Villalobos"
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:juan.martinez@jax.org
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/juanmartinezbs/
+    - icon: github
+      text: GitHub
+      href: https://github.com/martinezvbs
+    - icon: file-earmark-text
+      text: CV
+      href: files/Martinez-Villalobos_CV.pdf
+listing:
+  id: news-recent
+  contents: news.yml
+  template: news.ejs
+  sort: "date desc"
+  max-items: 2
+page-layout: full
+include-after-body:
+  text: '<script src="assets/tissue.js" defer></script>'
+---
+
+:::::: {.about-grid}
+
+::::: {.about-main}
+
+::: {.lede}
+I study cancer through the tissue itself, connecting routine H&E histology with
+single-cell and spatial measurements of the cells inside it.
+:::
+
+My PhD work in the [Chuang Lab](https://chuanglab.org/) at the JAX Cancer Center
+focuses on building a human-mouse map of spontaneous lung and liver tumors that
+arise in aged, genetically diverse mice. The approach anchors
+pathology foundation models with Xenium spatial transcriptomics and
+proteomics, so that cell identities measured in a small set of sections can be
+read from H&E across hundreds of slides.
+
+## Education
+
+```{=html}
+<div class="edu-path">
+<div class="edu-step s1 gap-after" title="B.S., Genomic Biotechnology, Universidad Autónoma de Nuevo León"><span class="edu-bar"></span><div class="edu-head"><b>B.S.</b> <span class="edu-inst">UANL</span></div><div class="edu-field">Genomic<br>Biotechnology</div><div class="edu-yr">2018–2022</div></div>
+<div class="edu-step s2 gap-after" title="Postgraduate Associate, Yale School of Medicine"><span class="edu-bar"></span><div class="edu-head"><b>PGA</b> <span class="edu-inst">Yale</span></div><div class="edu-field">Postgraduate<br>Associate</div><div class="edu-yr">2023–2025</div></div>
+<div class="edu-step s3 now" title="PhD, Biomedical Sciences, University of Connecticut Health Center"><span class="edu-bar"></span><div class="edu-head"><b>PhD</b> <span class="edu-inst">UConn</span></div><div class="edu-field">Biomedical<br>Sciences</div><div class="edu-yr">2025–present</div></div>
+</div>
+```
+
+:::::
+
+::::: {.about-news}
+
+## Recent news
+
+::: {#news-recent}
+:::
+
+[All news →](news.qmd){.news-more}
+
+:::::
+
+::::::

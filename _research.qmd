@@ -1,0 +1,77 @@
+---
+title: "Research"
+---
+
+## The Jackson Laboratory for Genomic Medicine
+
+::: {.entry}
+::: {.entry-meta}
+2025 – present · Advisor: Dr. Jeffrey Chuang
+:::
+**A human-mouse map of spontaneous cancer in aged, diverse mice.**
+Spontaneous lung and liver tumors in aged, genetically diverse mice (990 H&E
+slides, 744 mice), with pathology foundation models anchored by Xenium
+spatial transcriptomics and proteomics. Part of the
+[GAINS resource](https://doi.org/10.64898/2026.12.01.770536).
+:::
+
+::: {.entry}
+::: {.entry-meta}
+Collaboration · Dr. Michael Lewis, Baylor College of Medicine
+:::
+**Tumor-initiating cells across ten cancer types.**
+Tumor-initiating cells (TICs) in patient-derived xenografts (PDX), profiled by
+single-cell RNA-seq (64 samples, 600K cells) and Xenium spatial transcriptomics
+(99 sections, 3M cells).
+:::
+
+::: {.entry}
+::: {.entry-meta}
+Collaboration · Dr. Eva González-Suárez, CNIO, Spain
+:::
+**Denosumab and breast tumor histology.**
+Whether the RANKL inhibitor denosumab changes breast tumor histology in the
+D-BIOMARK trial (58 patients, 116 H&E slides), using pathology foundation model slide embeddings, a
+treatment-arm classifier and Visium HD spatial transcriptomics.
+:::
+
+## Columbia University
+
+::: {.entry}
+::: {.entry-meta}
+2025 · Advisors: Dr. Minah Kim and Dr. Patrick Murphy
+:::
+**Neurovascular signaling in Alzheimer's disease.**
+Altered cell-to-cell communication networks and how *ANGPT1*/*ANGPT2*–*TEK*
+signaling disruptions drive neurovascular breakdown.
+:::
+
+## Yale School of Medicine
+
+::: {.entry}
+::: {.entry-meta}
+2023 – 2025 · Advisor: Dr. Arnaud Augert
+:::
+**The epigenetic landscape of PBAF-deficient small cell lung cancer.**
+Integration of RNA-seq, ATAC-seq and CUT&RUN data generated in-house.
+:::
+
+::: {.entry}
+::: {.entry-meta}
+Collaboration · Dr. Don Nguyen
+:::
+**Neuronal and adhesion genes in lung cancer metastasis.**
+CRISPR screens in non-small cell lung cancer, *in vitro* and *in vivo*, with
+bulk, single-nucleus and spatial analyses of candidate genes.
+:::
+
+## Earlier work
+
+::: {.entry}
+::: {.entry-meta}
+2020 – 2022 · UANL and CIBNOR, Mexico
+:::
+Microbial diversity in alkaline sediments of Cuatro Ciénegas from shotgun
+metagenomics, cellulolytic actinomycetes from the Chihuahuan Desert, and the
+genomes of two *Vibrio* bacteriophages for shrimp aquaculture.
+:::

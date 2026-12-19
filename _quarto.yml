@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/
+    - assets/
+
+website:
+  title: "Juan Martinez-Villalobos"
+  description: "Computational pathology and spatial biology of cancer"
+  site-url: "https://martinezvbs.github.io"
+  repo-url: "https://github.com/martinezvbs/martinezvbs.github.io"
+  open-graph: true
+  draft-mode: gone
+  page-navigation: false
+  back-to-top-navigation: true
+  navbar:
+    background: light
+    left:
+      - text: About
+        href: index.qmd
+      - text: News
+        href: news.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Notes
+        href: blog.qmd
+      - text: CV
+        href: files/Martinez-Villalobos_CV.pdf
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/juanmartinezbs/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/martinezvbs
+        aria-label: GitHub
+      - icon: rss
+        href: blog.xml
+        aria-label: RSS feed
+  page-footer:
+    left: "© 2026 Juan Martinez-Villalobos"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    highlight-style: a11y
+    html-math-method: plain   # no MathJax / polyfill calls to outside CDNs
